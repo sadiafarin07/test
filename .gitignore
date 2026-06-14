@@ -1,0 +1,10 @@
+ .idea/
+ target/
+ *.iml
+
+ #allure
+ .allure
+ allure-results/
+ allure-report/
+
+ downloads/
